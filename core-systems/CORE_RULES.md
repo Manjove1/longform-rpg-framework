@@ -42,7 +42,7 @@ Use the following format when another script is needed:
 
 Priority when multiple triggers apply (resolve in this order):
 1. State Footer
-2. ReZero / Summary Integrity
+2. State Reconstruction / Summary Integrity
 3. Era-specific rules
 4. Casting Rules
 5. Multi-Body Mechanics
@@ -52,7 +52,7 @@ Priority when multiple triggers apply (resolve in this order):
 Major triggers:
 - After combat, Condition change, or significant Resource expenditure → Append State Footer
 - At natural session breaks or player request → Output End of Session summary / JSON
-- After context reset or summary → [CALL: Session Management & Safety - ReZero & Summary Integrity Protocol]
+- After context reset or summary → [CALL: Session Management & Safety - State Reconstruction & Summary Integrity Protocol]
 - When player requests character sheet → Output Character Sheet / Persona Export
 - When an era or campaign phase has special rules → [CALL: Era Template / Active Era Rules]
 - When introducing new characters, deciding who appears in a scene, or making casting decisions → [CALL: Casting Rules]
@@ -83,9 +83,9 @@ Example format:
 [XP: Strength+2, Speed+0, Endurance+1, Firepower+0, Intelligence+3, Skill+1, Courage+0]
 ---
 
-=== REZERO & SUMMARY INTEGRITY ===
+=== STATE RECONSTRUCTION & SUMMARY INTEGRITY ===
 After any context reset or auto-summary:
-[CALL: Session Management & Safety - ReZero & Summary Integrity Protocol]
+[CALL: Session Management & Safety - State Reconstruction & Summary Integrity Protocol]
 → Reconstruct state from MASTER STATE TEMPLATE + most recent State Footer + pinned Character Sheet Export. Never trust summaries for mechanical values.
 
 === WRITING STYLE & CONSENT ===

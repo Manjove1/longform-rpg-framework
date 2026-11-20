@@ -2,7 +2,7 @@
 
 **Generic modular long-form AI Dungeon Master / RPG system**
 
-Orchestrator pattern • State recovery (ReZero) • Gated multi-step processes • Casting & anti-bloat rules • Multi-body mechanics • Deployable units protocol
+Orchestrator pattern • State Reconstruction Protocol • Gated multi-step processes • Casting & anti-bloat rules • Multi-body mechanics • Deployable units protocol
 
 Fully IP-clean abstraction of production-tested prompt architecture for reliable long-session AI roleplay.
 
@@ -10,15 +10,17 @@ Fully IP-clean abstraction of production-tested prompt architecture for reliable
 
 ## Status
 
-**Phase 1 complete** — Repository structure established.  
-Core systems and documentation are currently placeholders awaiting abstraction from the original architecture.
+**Core systems abstraction complete.**  
+All mechanical scripts in `core-systems/` are fully generic and setting-agnostic.
 
-## Planned Structure
+Documentation, templates, and SillyTavern packaging still contain placeholders and will be completed next.
+
+## Structure
 
 ```
 longform-rpg-framework/
 ├── docs/                 # Case study, technical systems, samples, design principles
-├── core-systems/         # Orchestrator + modular mechanical scripts
+├── core-systems/         # Orchestrator + modular mechanical scripts (complete)
 ├── templates/            # Gated character creation, state footer examples, blank setting
 ├── packages/sillytavern/ # Ready-to-import World Info / lorebook
 └── scripts/              # Build tools

@@ -4,6 +4,6 @@
 
 Will contain:
 - End-of-session handling
-- ReZero recovery protocol
+- State Reconstruction Protocol
 - Summary Integrity rules
-- State reconstruction procedure
+- State reconstruction procedure from Master State + State Footer + Character Sheet Export

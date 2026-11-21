@@ -1,11 +1,30 @@
+Longform RPG Framework
 Copyright (c) 2026 Manjove1
 
 All Rights Reserved.
 
-This repository and its contents (original system architecture, prompt patterns,
-documentation, and related materials) are proprietary.
+------------------------------------------------------------
+PERMITTED USE
+------------------------------------------------------------
 
-No license is granted for commercial use, redistribution, modification, or
-derivative works without prior written permission from the copyright holder.
+You may:
+- Use this framework for personal, non-commercial roleplay and experimentation.
+- Modify copies for your own private use.
+- Reference the architecture and design ideas in public discussion with attribution.
 
-Personal review and evaluation are permitted.
+You may not:
+- Sell, license, or redistribute this framework (original or modified) as a product or paid asset.
+- Include it as a substantial component of a commercial game, app, subscription service, or paid prompt pack without a written commercial license from the copyright holder.
+- Remove or obscure copyright notices from copies you keep for personal use.
+
+------------------------------------------------------------
+COMMERCIAL LICENSING
+------------------------------------------------------------
+
+Commercial use requires a separate written license. Contact the copyright holder to discuss terms.
+
+------------------------------------------------------------
+NO WARRANTY
+------------------------------------------------------------
+
+This software and documentation are provided “as is”, without warranty of any kind. Use at your own risk.

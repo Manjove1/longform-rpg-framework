@@ -10,18 +10,18 @@ Fully IP-clean abstraction of production-tested prompt architecture for reliable
 
 ## Status
 
-**Core systems + Writing Quality layer complete.**  
-All mechanical scripts and the condensed Hard Rules quality module in `core-systems/` are fully generic and setting-agnostic.
+**Core systems, Writing Quality, Templates, and Documentation complete.**  
+All mechanical scripts, quality layer, templates, and docs are fully generic and setting-agnostic.
 
-Documentation, templates, and SillyTavern packaging still contain placeholders and will be completed next.
+SillyTavern packaging is the remaining major piece.
 
 ## Structure
 
 ```
 longform-rpg-framework/
-├── docs/                 # Case study, technical systems, samples, design principles
-├── core-systems/         # Orchestrator + modular mechanical scripts + Writing Quality (complete)
-├── templates/            # Gated character creation, state footer examples, blank setting
+├── docs/                 # Design principles, technical systems, case study, prompt samples (complete)
+├── core-systems/         # Orchestrator + modular scripts + Writing Quality (complete)
+├── templates/            # Gated character creation, state footer examples, blank setting (complete)
 ├── packages/sillytavern/ # Ready-to-import World Info / lorebook
 └── scripts/              # Build tools
 ```

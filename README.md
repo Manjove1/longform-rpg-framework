@@ -4,7 +4,7 @@ A modular system for long-form AI roleplay.
 
 It keeps mechanical state recoverable after summaries, stops models from skipping multi-step processes, and constrains the most common continuity and prose failures without locking the writing into a single voice.
 
-**Status:** Core systems, Writing Quality, Templates, and Documentation are complete. SillyTavern packaging is the remaining major piece.
+**Status:** Core systems, Writing Quality, Templates, Documentation, and a draft SillyTavern package are in place. Remaining work for product readiness: quickstart polish, one filled example setting, versioning, and commercial terms.
 
 ## Structure
 
@@ -13,9 +13,16 @@ longform-rpg-framework/
 ├── docs/                 # Design principles, technical systems, case study, prompt samples
 ├── core-systems/         # Orchestrator + modular scripts + Writing Quality
 ├── templates/            # Gated character creation, state footer examples, blank setting
-├── packages/sillytavern/ # Ready-to-import World Info / lorebook
+├── packages/sillytavern/ # Importable World Info + INSTALL guide
 └── scripts/              # Build tools
 ```
+
+## Quick start (SillyTavern)
+
+1. Open `packages/sillytavern/INSTALL.md`
+2. Import `longform-rpg-core.json` into World Info
+3. Keep Core Rules, Writing Quality, and Session Management constant
+4. Enable modular entries as needed for your campaign
 
 ## Design Goals
 

@@ -1,28 +1,33 @@
 # Longform RPG Framework
 
+**v0.1.0**
+
 A modular system for long-form AI roleplay.
 
 It keeps mechanical state recoverable after summaries, stops models from skipping multi-step processes, and constrains the most common continuity and prose failures without locking the writing into a single voice.
 
-**Status:** Core systems, Writing Quality, Templates, Documentation, and a draft SillyTavern package are in place. Remaining work for product readiness: quickstart polish, one filled example setting, versioning, and commercial terms.
+**Status:** v0.1.0 baseline — core systems, quality layer, templates, docs, SillyTavern package, quickstart, example setting, changelog, and license terms are in place.
+
+## Quick start
+
+See **[QUICKSTART.md](QUICKSTART.md)**.
+
+SillyTavern: import `packages/sillytavern/longform-rpg-core.json` and follow `packages/sillytavern/INSTALL.md`.
 
 ## Structure
 
 ```
 longform-rpg-framework/
-├── docs/                 # Design principles, technical systems, case study, prompt samples
-├── core-systems/         # Orchestrator + modular scripts + Writing Quality
-├── templates/            # Gated character creation, state footer examples, blank setting
-├── packages/sillytavern/ # Importable World Info + INSTALL guide
-└── scripts/              # Build tools
+├── QUICKSTART.md
+├── CHANGELOG.md
+├── LICENSE
+├── docs/
+├── core-systems/
+├── templates/
+├── packages/sillytavern/
+├── examples/minimal_port_city/
+└── scripts/
 ```
-
-## Quick start (SillyTavern)
-
-1. Open `packages/sillytavern/INSTALL.md`
-2. Import `longform-rpg-core.json` into World Info
-3. Keep Core Rules, Writing Quality, and Session Management constant
-4. Enable modular entries as needed for your campaign
 
 ## Design Goals
 
@@ -35,5 +40,5 @@ longform-rpg-framework/
 
 ## License
 
-All Rights Reserved (for now).  
-Commercial licensing will be defined once the system is product-ready.
+Personal, non-commercial use is permitted.  
+Commercial use requires a separate written license. See `LICENSE`.

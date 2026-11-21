@@ -16,6 +16,8 @@
 5. Confirm the entries appear.
 6. Enable the lorebook for the character or chat you are using.
 
+**If you see "Could not sanitize fileName" on import:** re-download the latest `longform-rpg-core.json` from the repo (the name field was sanitized to plain ASCII to avoid this). Hard-refresh the World Info panel if needed, then retry.
+
 ## Recommended setup
 
 **Keep these three constant (always active):**

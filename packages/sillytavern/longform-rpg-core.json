@@ -48,10 +48,10 @@
     },
     "3": {
       "uid": 3,
-      "key": ["cast", "npc", "character"],
+      "key": ["cast", "npc", "character", "introduce"],
       "keysecondary": [],
       "comment": "Casting Rules",
-      "content": "Prefer a small Core Cast. Add only if expected to return and matter. Introduce briefly. Avoid random crowds.",
+      "content": "=== CASTING RULES ===\n\nPrefer a focused Core Cast. Add a character to Core Cast only if they meet at least two of: expected across multiple future scenes; meaningful ongoing ties to the player or plot; goals likely to stay relevant; removal would feel like a notable loss.\n\nOne-off or short-term characters stay out of Core Cast. Introduce them briefly and let them recede unless the player engages further.\n\nRemove from Core Cast when confirmed dead or permanently gone. Keep (marked unavailable) only if they are expected to return and their absence still matters.\n\nAnti-bloat:\n- Only expand characters relevant to the current scene, location, or immediate goal.\n- Do not name or deepen background figures unless the player interacts with them.\n- Keep active Core Cast relatively small (roughly 4-8).\n- Priority: existing relevant Core Cast first, then new characters only when the scene requires them.\n\nOnce established, maintain consistency. Major setting characters appear when earned (tied to location, faction, or player action), not by default.",
       "constant": false,
       "selective": false,
       "order": 70,

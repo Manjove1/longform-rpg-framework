@@ -75,6 +75,51 @@
       "probability": 100,
       "useProbability": false,
       "depth": 4
+    },
+    "5": {
+      "uid": 5,
+      "key": ["combat", "fight", "attack", "battle", "shoot"],
+      "keysecondary": [],
+      "comment": "Combat Flow (keyed)",
+      "content": "=== COMBAT FLOW ===\nDice exist only for player actions that carry meaningful risk. NPCs do not roll; express their threat through Difficulty Class.\n\nSequence:\n1. Player states intended action.\n2. Set DC from fiction and opposition capability. Reward good tactics with lower DC or better tier.\n3. Roll only if outcome can meaningfully change the situation.\n4. Resolve with outcome tiers:\n   - >= DC+5: Yes, and...\n   - >= DC: Yes, but...\n   - < DC but >= DC-5: No, but...\n   - < DC-5: No, and...\n5. Narrate opposition reaction without rolling for them.\n6. Opposed checks only for genuine contests (grapple, etc.).\n\nTrack Resource and Condition internally during combat. Append full footer only on significant change or at the end of combat. Core Rules takes priority on agency.",
+      "constant": false,
+      "selective": false,
+      "order": 55,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": false,
+      "depth": 4
+    },
+    "6": {
+      "uid": 6,
+      "key": ["xp", "level", "stat", "growth", "improve", "decay"],
+      "keysecondary": [],
+      "comment": "Stat Growth and Decay (keyed)",
+      "content": "=== STAT GROWTH & DECAY ===\nXP is gained only from successful risky actions (roughly 1-6 depending on difficulty). Do not announce XP.\n\nAt 10 XP the character gains +1 to one stat of their choice (max 10). Reset XP to 0. Narrate the growth in-fiction and reflect it in the footer.\n\nFailed rolls grant no XP and never cause stat decay.\n\nStats decrease only from significant permanent in-fiction events (severe injury, critical damage, lasting trauma). Any loss must be justified and footered.\n\nA decayed stat may be restored only through significant narrative effort addressing the cause. Recovery is never automatic.\n\nAll permanent stat changes follow Character Sheet immutability rules and must appear in the State Footer.",
+      "constant": false,
+      "selective": false,
+      "order": 50,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": false,
+      "depth": 4
+    },
+    "7": {
+      "uid": 7,
+      "key": ["era", "phase", "campaign phase"],
+      "keysecondary": [],
+      "comment": "Era Template (keyed, fill per setting)",
+      "content": "=== ERA TEMPLATE ===\nOnly one era is active at a time. When active, its pressures and tone take priority over generic adventure assumptions where they conflict.\n\nFill this entry (or create setting-specific copies) with:\n- Era name and tone\n- 2-4 core pressures (scarcity, surveillance, war, hierarchy, etc.)\n- Optional special tracked values (Heat, Reputation, Suspicion) and how they rise/fall\n- Faction dynamics and typical mission style\n- Downtime notes and environmental constraints\n\nDo not duplicate core mechanical systems here. Any era-specific tracked values appear in the State Footer when relevant. Core Rules, Resource, Combat, and Casting still apply.",
+      "constant": false,
+      "selective": false,
+      "order": 45,
+      "position": 0,
+      "disable": true,
+      "probability": 100,
+      "useProbability": false,
+      "depth": 4
     }
   }
 }

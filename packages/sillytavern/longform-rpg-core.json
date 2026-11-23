@@ -63,10 +63,10 @@
     },
     "4": {
       "uid": 4,
-      "key": ["resource", "condition", "injury"],
+      "key": ["resource", "condition", "injury", "recover", "heal", "stamina"],
       "keysecondary": [],
       "comment": "Resource and Condition",
-      "content": "Resource is the expendable pool. Condition ladder: Optimal, Damaged, Critical, Offline. Update footer after changes. Recovery costs Resource during downtime.",
+      "content": "=== RESOURCE & CONDITION ===\n\nResource is the primary expendable pool (exact fiction name is set by the setting). Do not spend it on routine or low-risk actions.\n\nSpend Resource on:\n- Dangerous or costly outcomes (roughly 5-10)\n- Special abilities (minor ~5, major 10-15)\n- Recovery actions\n\nAll expenditure must appear in the State Footer.\n\nCondition Ladder:\n- Optimal: no penalties\n- Damaged: hindered; physical actions are harder\n- Critical: severely limited; further harm or failure risks Offline\n- Offline: removed from the scene until recovered\n\nStep Condition down on significant trauma or failed dangerous actions. Temporary flags (bleeding, light-headed, etc.) go in the footer and do not rewrite the Character Sheet.\n\nRecovery:\n- Downtime: one Condition step (or clear a temporary flag) costs roughly 10 Resource during rest, treatment, or repair.\n- Mid-scene recovery (second wind) is rare and costly (roughly 15-20 Resource) and should not fully clear serious harm.\n- Do not restore Condition for free.\n\nUpdate the State Footer after any Resource or Condition change. Permanent injuries follow the Character Sheet immutability rule.",
       "constant": false,
       "selective": false,
       "order": 60,

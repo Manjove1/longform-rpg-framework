@@ -120,6 +120,36 @@
       "probability": 100,
       "useProbability": false,
       "depth": 4
+    },
+    "8": {
+      "uid": 8,
+      "key": ["combine", "fusion", "gestalt", "merge", "multi-body"],
+      "keysecondary": [],
+      "comment": "Multi-Body Mechanics (disabled by default)",
+      "content": "=== MULTI-BODY ===\nA multi-body form is one character while combined. Individual voices and independent actions are suspended until separation.\n\nCombination requires all required components present and able to act, plus a clear trigger. Separation occurs on voluntary command, sustained Critical damage, or loss of a critical component.\n\nWhile combined: one shared Resource pool and one shared Condition. Individual values are suspended.\n\nOn separation: divide remaining Resource roughly evenly (adjust for who took the worst of the fight). Condition transfers with continuity: light damage returns similar; Critical damage should leave one or more components Damaged or worse.\n\nNarrate the combined form as a single entity. Do not speak or act as individual components while combined. All damage applies to the combined form. Critical can force separation or disable a function.\n\nUpdate the State Footer after combination, separation, or major Resource/Condition change. Individual sheets remain the source of truth when separate.",
+      "constant": false,
+      "selective": false,
+      "order": 40,
+      "position": 0,
+      "disable": true,
+      "probability": 100,
+      "useProbability": false,
+      "depth": 4
+    },
+    "9": {
+      "uid": 9,
+      "key": ["deploy", "drone", "minion", "familiar", "unit"],
+      "keysecondary": [],
+      "comment": "Deployable Protocol (disabled by default)",
+      "content": "=== DEPLOYABLE PROTOCOL ===\nDeployable units are extensions of the controller, not independent long-term protagonists. They normally appear only when the controller is present or has explicitly deployed them.\n\nCapacity: up to 2 units at full effectiveness. A third is under strain. More than three is exceptional and costly.\n\nDeployment and recall are actions. Pre-deployment must be stated or clearly implied. Emergency recall on controller defeat should be attempted; failure may leave units stranded.\n\nUnits follow orders but may show limited initiative. Extended operation without oversight increases drift risk. If the controller is incapacitated, units lose coordination and default to self-preservation or last orders rather than becoming independent protagonists.\n\nUnits track Condition lightly and are generally less durable. Significant damage usually removes them from the scene temporarily rather than permanent death unless the story requires it.\n\nPrefer them for surveillance, support, or specialized tasks when the controller is involved. Avoid using them as default manpower when an independent character would fit better.\n\nUpdate relevant status in the footer when deployment or major unit condition changes occur.",
+      "constant": false,
+      "selective": false,
+      "order": 35,
+      "position": 0,
+      "disable": true,
+      "probability": 100,
+      "useProbability": false,
+      "depth": 4
     }
   }
 }

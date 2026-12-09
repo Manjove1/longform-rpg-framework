@@ -5,7 +5,8 @@
 `longform-rpg-core.json` — a World Info / lorebook package containing:
 
 - **Always-on (constant)** entries: Core Rules, Writing Quality, Session Management
-- **Modular** entries: Casting, Resource & Condition, and placeholders for Multi-Body, Deployable, Combat, Growth, Era
+- **Modular (keyed)** entries: Casting Rules, Resource & Condition (with compact inventory), Combat Flow, Stat Growth & Decay
+- **Optional (disabled by default)**: Era Template, Multi-Body Mechanics, Deployable Protocol
 
 ## Import steps
 
@@ -27,8 +28,10 @@
 
 **Enable when needed:**
 - Casting Rules — most campaigns benefit from this
-- Resource & Condition — if you are using the mechanical Resource/Condition ladder
-- Multi-Body / Deployable / Combat / Growth / Era — turn on only for campaigns that use those systems
+- Resource & Condition — if you are using the mechanical Resource/Condition ladder and inventory tracking
+- Combat Flow — for structured combat resolution
+- Stat Growth & Decay — for progressive character advancement
+- Multi-Body / Deployable / Era — turn on only for campaigns that use those systems
 
 ## Priority guidance
 
@@ -41,6 +44,7 @@ If you also use a setting-specific lorebook, keep the Longform RPG core book **a
 1. Start a new chat (or clear context if testing).
 2. The system should begin with session-start / character-creation gating behavior from Core Rules.
 3. State Footers will appear after combat, Condition changes, and significant Resource spends.
+4. Inventory changes appear as a separate short `[INV:]` line.
 
 ## Updating
 

@@ -1,12 +1,12 @@
 # Longform RPG Framework
 
-**v0.1.0**
+**v0.2.0**
 
 A modular system for long-form AI roleplay.
 
 It keeps mechanical state recoverable after summaries, stops models from skipping multi-step processes, and constrains the most common continuity and prose failures without locking the writing into a single voice.
 
-**Status:** v0.1.0 baseline — core systems, quality layer, templates, docs, SillyTavern package, quickstart, example setting, changelog, and license terms are in place.
+**Status:** v0.2.0 — expanded modular package with inventory, combat flow, growth, and optional multi-body/deployable systems. Core systems, quality layer, templates, docs, SillyTavern package, quickstart, example setting, changelog, and license terms are in place.
 
 ## Quick start
 
